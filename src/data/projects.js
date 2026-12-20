@@ -13,9 +13,9 @@ export const PROJECTS = [
     repo: "https://github.com/cade-gray/platefind",
     image: "platefind",
     lead:
-      "A browser based license plate road trip game that works better than the ones you find on Google or in the app stores. The game is to spot plates from as many places as you can before the trip ends, and PlateFind keeps score across all of North America: the fifty US states and D.C., Canada's provinces and territories, and Mexico's states, with artwork for more than 2,400 plates, specialty designs included.",
+      "A license plate road trip game for the browser that beats the ones on Google and the app stores. Spot plates from the US, Canada and Mexico, with artwork for over 2,400 of them, and watch the map fill in as you go.",
     detail:
-      "Each road trip gets its own board, and every plate you log also lands in a plate passport, your all-time record, so the map shows what is new to you this trip and what you have spotted before. Signing in is optional and syncs trips and the passport across devices; without it, everything stays on the device. The part I care about most is that it keeps working when the signal does not, which is exactly when you are on a road trip. The plate list is cached on the device and shown immediately on load, before and without any network, and a failed refresh never clears what is already there. A service worker caches the app shell and the webfonts so the app can be opened with no signal at all, and the header tells you which of six connection states you are in. Nearby works out which state or province you are in from the device's location, entirely on-device, and lists it along with everything it borders, across the Canadian and Mexican borders too. Finds from the first version of the app carried over into the passport, so nobody lost a trip.",
+      "Every trip gets its own board, and everything you find also goes into a plate passport that keeps your all-time record. Sign in if you want it synced across devices. It also works with no signal, which is kind of the point on a road trip: plates are cached on your device, the app opens offline, and Nearby uses your location to show which plates you're likely to see.",
   },
   {
     id: "jokedle",
