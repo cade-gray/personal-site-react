@@ -30,10 +30,9 @@ export default function Home() {
           </h1>
 
           <Reveal as="p" className="hero__lead" delay={140}>
-            I am a Integrations Systems Analyst at one of the top credit unions in the United States. A
-            lot of my work is automating processes and integrating vendor platforms to share data with each
-            other, along with building the raw SQLs, APIs, and internal tooling
-            around them.
+            I'm an Integrations Systems Analyst at one of the top credit unions in the United States. A
+            lot of my work is automating processes and connecting vendor platforms so they can share data,
+            along with building the raw SQL, APIs, and internal tooling around them.
           </Reveal>
 
           <Reveal className="hero__actions" delay={220}>
